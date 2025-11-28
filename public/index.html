@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <title>Wichteln</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="snow"></div>
+
+  <div class="app">
+    <h1>🎁 Wichteln</h1>
+
+    <section class="card">
+      <h2>Teilnehmen</h2>
+      <input id="name" placeholder="Dein Name">
+      <input id="address" placeholder="Deine Adresse">
+      <button id="registerBtn">Eintragen</button>
+      <p id="regMsg" class="msg"></p>
+      <p class="note">Merke dir die angezeigte ID — damit kannst du später dein Ergebnis anschauen.</p>
+      <p id="yourId" class="idbox"></p>
+    </section>
+
+    <section class="card">
+      <h2>Meine gezogene Person</h2>
+      <input id="idQuery" placeholder="Deine ID">
+      <button id="showBtn">Anzeigen</button>
+      <div id="result" class="msg"></div>
+    </section>
+
+    <section class="card">
+      <h2>Admin</h2>
+      <input id="adminPw" type="password" placeholder="Admin Passwort">
+      <button id="adminLoginBtn">Anmelden (Admin)</button>
+
+      <div id="adminControls" style="display:none">
+        <button id="drawAllBtn">🎲 Wichteln mischen</button>
+        <button id="reloadBtn">🔄 Teilnehmer neu laden</button>
+        <div id="adminList"></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

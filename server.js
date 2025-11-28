@@ -11,7 +11,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 // Dateien / Konfiguration
 const DATA_FILE = path.join(__dirname, 'data.json');
-const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'wichtel123'; // setze env var in Produktion
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'wichtelnkatja25bundeskanzlerin'; // setze env var in Produktion
 
 // Hilfsfunktionen: load/save
 function loadData() {
@@ -144,3 +144,4 @@ app.get('/', (req, res) => {
 // Start server: auf process.env.PORT (für Render) oder 3000 lokal
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log(`Server läuft auf Port ${PORT}`));
+
